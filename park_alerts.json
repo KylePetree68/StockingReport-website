@@ -1,5 +1,5 @@
 {
- "_fetched": "2026-12-09T13:03:56Z",
+ "_fetched": "2026-12-10T15:34:49Z",
  "_source": "https://wwwapps.emnrd.nm.gov/SPD/ParksReportingPublicDisplay/Closure",
  "Caballo Lake": {
   "phone": "(575) 743-3942",
@@ -85,6 +85,12 @@
  "Eagle Nest Lake": {
   "phone": "(575) 377-1594",
   "alerts": [
+   {
+    "text": "Six-Mile Day Use Closure due to maintenance until further notice!",
+    "posted": "12/9/2026",
+    "until": "ongoing",
+    "boating": false
+   },
    {
     "text": "Eagle Nest Campground will be closed on November 12th and will reopen on April 1st. There will be no other camping in the park. Please check Cimarron Canyon and Coyote Creek State Parks for camping. Remember to check their park alerts and know limitations before you go.",
     "posted": "10/28/2026",

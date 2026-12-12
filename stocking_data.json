@@ -2,6 +2,14 @@
   "Alto Lake": {
     "records": [
       {
+        "date": "2026-12-09",
+        "species": "Triploid Rainbow Trout",
+        "quantity": "998",
+        "length": "10.2",
+        "hatchery": "Rock Lake Trout Rearing Facility",
+        "reportUrl": "https://wildlife.dgf.nm.gov/download/stocking-report-12-11-26/?wpdmdl=57695&refresh=6b1d16d1bcced1797068497"
+      },
+      {
         "date": "2026-11-17",
         "species": "Triploid Rainbow Trout",
         "quantity": "1000",
@@ -1177,6 +1185,14 @@
   },
   "Alumni Pond": {
     "records": [
+      {
+        "date": "2026-12-08",
+        "species": "Triploid Rainbow Trout",
+        "quantity": "308",
+        "length": "10.4",
+        "hatchery": "Lisboa Springs Trout Hatchery",
+        "reportUrl": "https://wildlife.dgf.nm.gov/download/stocking-report-12-11-26/?wpdmdl=57695&refresh=6b1d16d1bcced1797068497"
+      },
       {
         "date": "2026-12-01",
         "species": "Triploid Rainbow Trout",
@@ -4586,6 +4602,14 @@
   "Blue Hole Park Pond": {
     "records": [
       {
+        "date": "2026-12-09",
+        "species": "Triploid Rainbow Trout",
+        "quantity": "100",
+        "length": "10.5",
+        "hatchery": "Rock Lake Trout Rearing Facility",
+        "reportUrl": "https://wildlife.dgf.nm.gov/download/stocking-report-12-11-26/?wpdmdl=57695&refresh=6b1d16d1bcced1797068497"
+      },
+      {
         "date": "2026-11-30",
         "species": "Triploid Rainbow Trout",
         "quantity": "101",
@@ -7553,6 +7577,14 @@
   },
   "El Rito Creek (Nr Santa Rosa)": {
     "records": [
+      {
+        "date": "2026-12-09",
+        "species": "Triploid Rainbow Trout",
+        "quantity": "49",
+        "length": "10.5",
+        "hatchery": "Rock Lake Trout Rearing Facility",
+        "reportUrl": "https://wildlife.dgf.nm.gov/download/stocking-report-12-11-26/?wpdmdl=57695&refresh=6b1d16d1bcced1797068497"
+      },
       {
         "date": "2026-11-30",
         "species": "Triploid Rainbow Trout",
@@ -13495,6 +13527,14 @@
   "Perch Lake (Guadalupe County)": {
     "records": [
       {
+        "date": "2026-12-09",
+        "species": "Triploid Rainbow Trout",
+        "quantity": "300",
+        "length": "10.5",
+        "hatchery": "Rock Lake Trout Rearing Facility",
+        "reportUrl": "https://wildlife.dgf.nm.gov/download/stocking-report-12-11-26/?wpdmdl=57695&refresh=6b1d16d1bcced1797068497"
+      },
+      {
         "date": "2026-11-30",
         "species": "Triploid Rainbow Trout",
         "quantity": "250",
@@ -14942,6 +14982,14 @@
   },
   "Rio Grande (Elephant Butte To Caballo)": {
     "records": [
+      {
+        "date": "2026-12-08",
+        "species": "Triploid Rainbow Trout",
+        "quantity": "880",
+        "length": "10.4",
+        "hatchery": "Lisboa Springs Trout Hatchery",
+        "reportUrl": "https://wildlife.dgf.nm.gov/download/stocking-report-12-11-26/?wpdmdl=57695&refresh=6b1d16d1bcced1797068497"
+      },
       {
         "date": "2026-12-01",
         "species": "Triploid Rainbow Trout",
@@ -16407,6 +16455,14 @@
   "Trees Lake": {
     "records": [
       {
+        "date": "2026-12-08",
+        "species": "Triploid Rainbow Trout",
+        "quantity": "264",
+        "length": "10.4",
+        "hatchery": "Lisboa Springs Trout Hatchery",
+        "reportUrl": "https://wildlife.dgf.nm.gov/download/stocking-report-12-11-26/?wpdmdl=57695&refresh=6b1d16d1bcced1797068497"
+      },
+      {
         "date": "2026-12-01",
         "species": "Triploid Rainbow Trout",
         "quantity": "317",
@@ -17695,6 +17751,14 @@
   "Young Pond": {
     "records": [
       {
+        "date": "2026-12-08",
+        "species": "Triploid Rainbow Trout",
+        "quantity": "308",
+        "length": "10.4",
+        "hatchery": "Lisboa Springs Trout Hatchery",
+        "reportUrl": "https://wildlife.dgf.nm.gov/download/stocking-report-12-11-26/?wpdmdl=57695&refresh=6b1d16d1bcced1797068497"
+      },
+      {
         "date": "2026-11-17",
         "species": "Triploid Rainbow Trout",
         "quantity": "490",
@@ -18654,6 +18718,14 @@
   },
   "Albuquerque Drain": {
     "records": [
+      {
+        "date": "2026-12-09",
+        "species": "Triploid Rainbow Trout",
+        "quantity": "161",
+        "length": "10.2",
+        "hatchery": "Lisboa Springs Trout Hatchery",
+        "reportUrl": "https://wildlife.dgf.nm.gov/download/stocking-report-12-11-26/?wpdmdl=57695&refresh=6b1d16d1bcced1797068497"
+      },
       {
         "date": "2026-11-30",
         "species": "Triploid Rainbow Trout",
@@ -22791,6 +22863,14 @@
   "Belen Riverside Drain": {
     "records": [
       {
+        "date": "2026-12-09",
+        "species": "Triploid Rainbow Trout",
+        "quantity": "200",
+        "length": "10.2",
+        "hatchery": "Lisboa Springs Trout Hatchery",
+        "reportUrl": "https://wildlife.dgf.nm.gov/download/stocking-report-12-11-26/?wpdmdl=57695&refresh=6b1d16d1bcced1797068497"
+      },
+      {
         "date": "2026-11-30",
         "species": "Triploid Rainbow Trout",
         "quantity": "200",
@@ -24071,6 +24151,14 @@
   "Bernalillo Drain": {
     "records": [
       {
+        "date": "2026-12-09",
+        "species": "Triploid Rainbow Trout",
+        "quantity": "81",
+        "length": "10.2",
+        "hatchery": "Lisboa Springs Trout Hatchery",
+        "reportUrl": "https://wildlife.dgf.nm.gov/download/stocking-report-12-11-26/?wpdmdl=57695&refresh=6b1d16d1bcced1797068497"
+      },
+      {
         "date": "2026-11-30",
         "species": "Triploid Rainbow Trout",
         "quantity": "81",
@@ -24750,6 +24838,14 @@
   },
   "Bill Evans Lake": {
     "records": [
+      {
+        "date": "2026-12-10",
+        "species": "Triploid Rainbow Trout",
+        "quantity": "1522",
+        "length": "10.1",
+        "hatchery": "Los Ojos Hatchery (Parkview)",
+        "reportUrl": "https://wildlife.dgf.nm.gov/download/stocking-report-12-11-26/?wpdmdl=57695&refresh=6b1d16d1bcced1797068497"
+      },
       {
         "date": "2026-12-01",
         "species": "Triploid Rainbow Trout",
@@ -26102,6 +26198,14 @@
   },
   "Conservancy Park Lake (Aka Tingley Beach)": {
     "records": [
+      {
+        "date": "2026-12-09",
+        "species": "Triploid Rainbow Trout",
+        "quantity": "2650",
+        "length": "10.2",
+        "hatchery": "Lisboa Springs Trout Hatchery",
+        "reportUrl": "https://wildlife.dgf.nm.gov/download/stocking-report-12-11-26/?wpdmdl=57695&refresh=6b1d16d1bcced1797068497"
+      },
       {
         "date": "2026-11-30",
         "species": "Triploid Rainbow Trout",
@@ -30775,6 +30879,14 @@
   "Bosque Redondo": {
     "records": [
       {
+        "date": "2026-12-08",
+        "species": "Triploid Rainbow Trout",
+        "quantity": "249",
+        "length": "10.5",
+        "hatchery": "Rock Lake Trout Rearing Facility",
+        "reportUrl": "https://wildlife.dgf.nm.gov/download/stocking-report-12-11-26/?wpdmdl=57695&refresh=6b1d16d1bcced1797068497"
+      },
+      {
         "date": "2026-11-16",
         "species": "Triploid Rainbow Trout",
         "quantity": "249",
@@ -32799,6 +32911,14 @@
   "Chaparral Park Lake": {
     "records": [
       {
+        "date": "2026-12-08",
+        "species": "Triploid Rainbow Trout",
+        "quantity": "403",
+        "length": "10.5",
+        "hatchery": "Rock Lake Trout Rearing Facility",
+        "reportUrl": "https://wildlife.dgf.nm.gov/download/stocking-report-12-11-26/?wpdmdl=57695&refresh=6b1d16d1bcced1797068497"
+      },
+      {
         "date": "2026-11-16",
         "species": "Triploid Rainbow Trout",
         "quantity": "401",
@@ -33830,6 +33950,14 @@
   },
   "Dennis Chaves Pond": {
     "records": [
+      {
+        "date": "2026-12-08",
+        "species": "Triploid Rainbow Trout",
+        "quantity": "501",
+        "length": "10.5",
+        "hatchery": "Rock Lake Trout Rearing Facility",
+        "reportUrl": "https://wildlife.dgf.nm.gov/download/stocking-report-12-11-26/?wpdmdl=57695&refresh=6b1d16d1bcced1797068497"
+      },
       {
         "date": "2026-11-16",
         "species": "Triploid Rainbow Trout",
@@ -34863,6 +34991,14 @@
   "Eunice Lake": {
     "records": [
       {
+        "date": "2026-12-08",
+        "species": "Triploid Rainbow Trout",
+        "quantity": "403",
+        "length": "10.5",
+        "hatchery": "Rock Lake Trout Rearing Facility",
+        "reportUrl": "https://wildlife.dgf.nm.gov/download/stocking-report-12-11-26/?wpdmdl=57695&refresh=6b1d16d1bcced1797068497"
+      },
+      {
         "date": "2026-11-16",
         "species": "Triploid Rainbow Trout",
         "quantity": "401",
@@ -35822,6 +35958,22 @@
   },
   "Fenton Lake": {
     "records": [
+      {
+        "date": "2026-12-09",
+        "species": "Triploid Rainbow Trout",
+        "quantity": "500",
+        "length": "10.1",
+        "hatchery": "Los Ojos Hatchery (Parkview)",
+        "reportUrl": "https://wildlife.dgf.nm.gov/download/stocking-report-12-11-26/?wpdmdl=57695&refresh=6b1d16d1bcced1797068497"
+      },
+      {
+        "date": "2026-12-08",
+        "species": "Triploid Rainbow Trout",
+        "quantity": "2496",
+        "length": "12.4",
+        "hatchery": "Los Ojos Hatchery (Parkview)",
+        "reportUrl": "https://wildlife.dgf.nm.gov/download/stocking-report-12-11-26/?wpdmdl=57695&refresh=6b1d16d1bcced1797068497"
+      },
       {
         "date": "2026-12-02",
         "species": "Triploid Rainbow Trout",
@@ -37358,6 +37510,14 @@
   },
   "Glenwood Pond": {
     "records": [
+      {
+        "date": "2026-12-10",
+        "species": "Triploid Rainbow Trout",
+        "quantity": "239",
+        "length": "10.1",
+        "hatchery": "Los Ojos Hatchery (Parkview)",
+        "reportUrl": "https://wildlife.dgf.nm.gov/download/stocking-report-12-11-26/?wpdmdl=57695&refresh=6b1d16d1bcced1797068497"
+      },
       {
         "date": "2026-11-14",
         "species": "Triploid Rainbow Trout",
@@ -39119,6 +39279,14 @@
   "Green Meadow Lake": {
     "records": [
       {
+        "date": "2026-12-08",
+        "species": "Triploid Rainbow Trout",
+        "quantity": "899",
+        "length": "10.5",
+        "hatchery": "Rock Lake Trout Rearing Facility",
+        "reportUrl": "https://wildlife.dgf.nm.gov/download/stocking-report-12-11-26/?wpdmdl=57695&refresh=6b1d16d1bcced1797068497"
+      },
+      {
         "date": "2026-11-16",
         "species": "Triploid Rainbow Trout",
         "quantity": "899",
@@ -40086,6 +40254,14 @@
   },
   "Greene Acres Lake": {
     "records": [
+      {
+        "date": "2026-12-08",
+        "species": "Triploid Rainbow Trout",
+        "quantity": "501",
+        "length": "10.5",
+        "hatchery": "Rock Lake Trout Rearing Facility",
+        "reportUrl": "https://wildlife.dgf.nm.gov/download/stocking-report-12-11-26/?wpdmdl=57695&refresh=6b1d16d1bcced1797068497"
+      },
       {
         "date": "2026-11-16",
         "species": "Triploid Rainbow Trout",
@@ -41055,6 +41231,14 @@
   "Harry Mcadams Park Pond": {
     "records": [
       {
+        "date": "2026-12-08",
+        "species": "Triploid Rainbow Trout",
+        "quantity": "100",
+        "length": "10.5",
+        "hatchery": "Rock Lake Trout Rearing Facility",
+        "reportUrl": "https://wildlife.dgf.nm.gov/download/stocking-report-12-11-26/?wpdmdl=57695&refresh=6b1d16d1bcced1797068497"
+      },
+      {
         "date": "2026-11-16",
         "species": "Triploid Rainbow Trout",
         "quantity": "100",
@@ -41718,6 +41902,14 @@
   },
   "Jal Lake": {
     "records": [
+      {
+        "date": "2026-12-08",
+        "species": "Triploid Rainbow Trout",
+        "quantity": "403",
+        "length": "10.5",
+        "hatchery": "Rock Lake Trout Rearing Facility",
+        "reportUrl": "https://wildlife.dgf.nm.gov/download/stocking-report-12-11-26/?wpdmdl=57695&refresh=6b1d16d1bcced1797068497"
+      },
       {
         "date": "2026-11-16",
         "species": "Triploid Rainbow Trout",
@@ -42646,6 +42838,14 @@
   },
   "Lake Maloya": {
     "records": [
+      {
+        "date": "2026-12-08",
+        "species": "Triploid Rainbow Trout",
+        "quantity": "1751",
+        "length": "10.6",
+        "hatchery": "Red River Trout Hatchery",
+        "reportUrl": "https://wildlife.dgf.nm.gov/download/stocking-report-12-11-26/?wpdmdl=57695&refresh=6b1d16d1bcced1797068497"
+      },
       {
         "date": "2026-11-23",
         "species": "Triploid Rainbow Trout",
@@ -44687,6 +44887,14 @@
   "Ned Houk Ponds": {
     "records": [
       {
+        "date": "2026-12-08",
+        "species": "Triploid Rainbow Trout",
+        "quantity": "501",
+        "length": "10.5",
+        "hatchery": "Rock Lake Trout Rearing Facility",
+        "reportUrl": "https://wildlife.dgf.nm.gov/download/stocking-report-12-11-26/?wpdmdl=57695&refresh=6b1d16d1bcced1797068497"
+      },
+      {
         "date": "2026-11-16",
         "species": "Triploid Rainbow Trout",
         "quantity": "500",
@@ -45646,6 +45854,14 @@
   },
   "Oasis Park Lake": {
     "records": [
+      {
+        "date": "2026-12-08",
+        "species": "Triploid Rainbow Trout",
+        "quantity": "801",
+        "length": "10.5",
+        "hatchery": "Rock Lake Trout Rearing Facility",
+        "reportUrl": "https://wildlife.dgf.nm.gov/download/stocking-report-12-11-26/?wpdmdl=57695&refresh=6b1d16d1bcced1797068497"
+      },
       {
         "date": "2026-11-16",
         "species": "Triploid Rainbow Trout",
@@ -46607,6 +46823,14 @@
   "Pecos River (Vill Of Pecos - Villanueva)": {
     "records": [
       {
+        "date": "2026-12-08",
+        "species": "Triploid Rainbow Trout",
+        "quantity": "499",
+        "length": "10.2",
+        "hatchery": "Lisboa Springs Trout Hatchery",
+        "reportUrl": "https://wildlife.dgf.nm.gov/download/stocking-report-12-11-26/?wpdmdl=57695&refresh=6b1d16d1bcced1797068497"
+      },
+      {
         "date": "2026-12-01",
         "species": "Triploid Rainbow Trout",
         "quantity": "501",
@@ -47198,6 +47422,14 @@
   },
   "Peralta Drain": {
     "records": [
+      {
+        "date": "2026-12-09",
+        "species": "Triploid Rainbow Trout",
+        "quantity": "251",
+        "length": "10.2",
+        "hatchery": "Lisboa Springs Trout Hatchery",
+        "reportUrl": "https://wildlife.dgf.nm.gov/download/stocking-report-12-11-26/?wpdmdl=57695&refresh=6b1d16d1bcced1797068497"
+      },
       {
         "date": "2026-11-30",
         "species": "Triploid Rainbow Trout",
@@ -48390,6 +48622,14 @@
   },
   "Rancho Grande Pond": {
     "records": [
+      {
+        "date": "2026-12-10",
+        "species": "Triploid Rainbow Trout",
+        "quantity": "151",
+        "length": "10.1",
+        "hatchery": "Los Ojos Hatchery (Parkview)",
+        "reportUrl": "https://wildlife.dgf.nm.gov/download/stocking-report-12-11-26/?wpdmdl=57695&refresh=6b1d16d1bcced1797068497"
+      },
       {
         "date": "2026-11-14",
         "species": "Triploid Rainbow Trout",
@@ -50103,6 +50343,14 @@
   "Carrizozo Recreation Lake": {
     "records": [
       {
+        "date": "2026-12-09",
+        "species": "Triploid Rainbow Trout",
+        "quantity": "200",
+        "length": "10.5",
+        "hatchery": "Rock Lake Trout Rearing Facility",
+        "reportUrl": "https://wildlife.dgf.nm.gov/download/stocking-report-12-11-26/?wpdmdl=57695&refresh=6b1d16d1bcced1797068497"
+      },
+      {
         "date": "2026-11-17",
         "species": "Triploid Rainbow Trout",
         "quantity": "200",
@@ -50991,6 +51239,14 @@
   "Corona Pond": {
     "records": [
       {
+        "date": "2026-12-09",
+        "species": "Triploid Rainbow Trout",
+        "quantity": "200",
+        "length": "10.2",
+        "hatchery": "Rock Lake Trout Rearing Facility",
+        "reportUrl": "https://wildlife.dgf.nm.gov/download/stocking-report-12-11-26/?wpdmdl=57695&refresh=6b1d16d1bcced1797068497"
+      },
+      {
         "date": "2026-11-17",
         "species": "Triploid Rainbow Trout",
         "quantity": "200",
@@ -51854,6 +52110,14 @@
   },
   "Grindstone Reservoir": {
     "records": [
+      {
+        "date": "2026-12-09",
+        "species": "Triploid Rainbow Trout",
+        "quantity": "1500",
+        "length": "10.1",
+        "hatchery": "Rock Lake Trout Rearing Facility",
+        "reportUrl": "https://wildlife.dgf.nm.gov/download/stocking-report-12-11-26/?wpdmdl=57695&refresh=6b1d16d1bcced1797068497"
+      },
       {
         "date": "2026-11-17",
         "species": "Triploid Rainbow Trout",
@@ -53919,6 +54183,14 @@
   "Bluewater Lake": {
     "records": [
       {
+        "date": "2026-12-07",
+        "species": "Triploid Rainbow Trout",
+        "quantity": "2084",
+        "length": "10.7",
+        "hatchery": "Red River Trout Hatchery",
+        "reportUrl": "https://wildlife.dgf.nm.gov/download/stocking-report-12-11-26/?wpdmdl=57695&refresh=6b1d16d1bcced1797068497"
+      },
+      {
         "date": "2026-11-30",
         "species": "Triploid Rainbow Trout",
         "quantity": "3920",
@@ -55175,6 +55447,14 @@
   "Pecos River (Lake Sumner To Roswell)": {
     "records": [
       {
+        "date": "2026-12-08",
+        "species": "Triploid Rainbow Trout",
+        "quantity": "300",
+        "length": "10.5",
+        "hatchery": "Rock Lake Trout Rearing Facility",
+        "reportUrl": "https://wildlife.dgf.nm.gov/download/stocking-report-12-11-26/?wpdmdl=57695&refresh=6b1d16d1bcced1797068497"
+      },
+      {
         "date": "2026-11-16",
         "species": "Triploid Rainbow Trout",
         "quantity": "299",
@@ -55662,6 +55942,14 @@
   },
   "Rio Bonito Lower": {
     "records": [
+      {
+        "date": "2026-12-09",
+        "species": "Triploid Rainbow Trout",
+        "quantity": "149",
+        "length": "10.5",
+        "hatchery": "Rock Lake Trout Rearing Facility",
+        "reportUrl": "https://wildlife.dgf.nm.gov/download/stocking-report-12-11-26/?wpdmdl=57695&refresh=6b1d16d1bcced1797068497"
+      },
       {
         "date": "2026-11-17",
         "species": "Triploid Rainbow Trout",
@@ -57950,6 +58238,14 @@
   },
   "Timberon Ponds": {
     "records": [
+      {
+        "date": "2026-12-09",
+        "species": "Triploid Rainbow Trout",
+        "quantity": "249",
+        "length": "10.5",
+        "hatchery": "Rock Lake Trout Rearing Facility",
+        "reportUrl": "https://wildlife.dgf.nm.gov/download/stocking-report-12-11-26/?wpdmdl=57695&refresh=6b1d16d1bcced1797068497"
+      },
       {
         "date": "2026-11-17",
         "species": "Triploid Rainbow Trout",
@@ -61791,6 +62087,14 @@
   "Jemez River": {
     "records": [
       {
+        "date": "2026-12-09",
+        "species": "Triploid Rainbow Trout",
+        "quantity": "999",
+        "length": "10.1",
+        "hatchery": "Los Ojos Hatchery (Parkview)",
+        "reportUrl": "https://wildlife.dgf.nm.gov/download/stocking-report-12-11-26/?wpdmdl=57695&refresh=6b1d16d1bcced1797068497"
+      },
+      {
         "date": "2026-11-18",
         "species": "Triploid Rainbow Trout",
         "quantity": "1008",
@@ -62982,6 +63286,14 @@
   },
   "Liam Knight Pond": {
     "records": [
+      {
+        "date": "2026-12-09",
+        "species": "Triploid Rainbow Trout",
+        "quantity": "115",
+        "length": "10.2",
+        "hatchery": "Lisboa Springs Trout Hatchery",
+        "reportUrl": "https://wildlife.dgf.nm.gov/download/stocking-report-12-11-26/?wpdmdl=57695&refresh=6b1d16d1bcced1797068497"
+      },
       {
         "date": "2026-11-30",
         "species": "Triploid Rainbow Trout",
@@ -64974,6 +65286,14 @@
   },
   "Monastery Lake": {
     "records": [
+      {
+        "date": "2026-12-08",
+        "species": "Triploid Rainbow Trout",
+        "quantity": "501",
+        "length": "10.2",
+        "hatchery": "Lisboa Springs Trout Hatchery",
+        "reportUrl": "https://wildlife.dgf.nm.gov/download/stocking-report-12-11-26/?wpdmdl=57695&refresh=6b1d16d1bcced1797068497"
+      },
       {
         "date": "2026-12-01",
         "species": "Triploid Rainbow Trout",
@@ -90263,6 +90583,14 @@
   "Gila River (East, Middle, West Forks)": {
     "records": [
       {
+        "date": "2026-12-08",
+        "species": "Gila Trout",
+        "quantity": "563",
+        "length": "5.0",
+        "hatchery": "Federal Hatchery",
+        "reportUrl": "https://wildlife.dgf.nm.gov/download/stocking-report-12-11-26/?wpdmdl=57695&refresh=6b1d16d1bcced1797068497"
+      },
+      {
         "date": "2025-11-05",
         "species": "Gila Trout",
         "quantity": "7160",
@@ -97992,6 +98320,14 @@
   },
   "Rock Lake Hatchery Kids Ponds (Near Roswell)": {
     "records": [
+      {
+        "date": "2026-12-09",
+        "species": "Triploid Rainbow Trout",
+        "quantity": "19",
+        "length": "10.5",
+        "hatchery": "Rock Lake Trout Rearing Facility",
+        "reportUrl": "https://wildlife.dgf.nm.gov/download/stocking-report-12-11-26/?wpdmdl=57695&refresh=6b1d16d1bcced1797068497"
+      },
       {
         "date": "2026-11-30",
         "species": "Triploid Rainbow Trout",

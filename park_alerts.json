@@ -1,5 +1,5 @@
 {
- "_fetched": "2026-12-14T15:58:34Z",
+ "_fetched": "2026-12-15T20:33:50Z",
  "_source": "https://wwwapps.emnrd.nm.gov/SPD/ParksReportingPublicDisplay/Closure",
  "Caballo Lake": {
   "phone": "(575) 743-3942",
@@ -85,6 +85,12 @@
  "Eagle Nest Lake": {
   "phone": "(575) 377-1594",
   "alerts": [
+   {
+    "text": "Eagle Nest Lake surface is temporarily closed to boating, ice-fishing, walking, and all other activities due to recent winter weather conditions that created unsafe lake surface conditions. The lake is currently closed to all watercrafts including canoes, kayaks, inflatables, and all types of motorboats. Park staff will continue to monitor ice conditions for ice fishing.",
+    "posted": "12/15/2026",
+    "until": "ongoing",
+    "boating": true
+   },
    {
     "text": "Six-Mile Day Use Closure due to maintenance until further notice!",
     "posted": "12/9/2026",

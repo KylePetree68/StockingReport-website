@@ -1,17 +1,13 @@
 {
- "_generated": "2026-12-16T12:38:43Z",
+ "_generated": "2026-12-17T07:28:55Z",
  "_readme": "Daily water-surface elevation (ft) or storage (ac-ft) per reservoir; see lake_level_sources.json. Written by fetch_lake_levels.py.",
  "Bluewater Lake": {
   "source": "usgs",
   "label": "USGS 08341400 Bluewater Lake near Bluewater",
   "unit": "ft",
   "full_pool_ft": null,
-  "fetched": "2026-12-16",
+  "fetched": "2026-12-17",
   "series": [
-   [
-    "2025-11-11",
-    7369.19
-   ],
    [
     "2025-11-12",
     7369.17
@@ -1563,12 +1559,8 @@
   "label": "USGS 07205500 Eagle Nest Lake near Eagle Nest",
   "unit": "ft",
   "full_pool_ft": null,
-  "fetched": "2026-12-16",
+  "fetched": "2026-12-17",
   "series": [
-   [
-    "2025-11-11",
-    8167.35
-   ],
    [
     "2025-11-12",
     8167.35
@@ -3164,12 +3156,8 @@
   "label": "USGS 07199450 Lake Maloya near Raton",
   "unit": "ft",
   "full_pool_ft": null,
-  "fetched": "2026-12-16",
+  "fetched": "2026-12-17",
   "series": [
-   [
-    "2025-11-11",
-    7510.82
-   ],
    [
     "2025-11-12",
     7510.83
@@ -4569,12 +4557,8 @@
   "label": "USGS 07226800 Ute Reservoir near Logan (storage)",
   "unit": "ac-ft",
   "full_pool_ft": null,
-  "fetched": "2026-12-16",
+  "fetched": "2026-12-17",
   "series": [
-   [
-    "2025-11-11",
-    197800.0
-   ],
    [
     "2025-11-12",
     197800.0
@@ -12598,12 +12582,8 @@
   "label": "Bureau of Reclamation, Heron Reservoir",
   "unit": "ft",
   "full_pool_ft": null,
-  "fetched": "2026-12-16",
+  "fetched": "2026-12-17",
   "series": [
-   [
-    "2025-11-11",
-    7082.57
-   ],
    [
     "2025-11-12",
     7082.42
@@ -14207,12 +14187,8 @@
   "label": "Bureau of Reclamation, Navajo Reservoir",
   "unit": "ft",
   "full_pool_ft": null,
-  "fetched": "2026-12-16",
+  "fetched": "2026-12-17",
   "series": [
-   [
-    "2025-11-11",
-    6033.59
-   ],
    [
     "2025-11-12",
     6033.55
@@ -15816,12 +15792,8 @@
   "label": "Bureau of Reclamation, El Vado Lake",
   "unit": "ft",
   "full_pool_ft": null,
-  "fetched": "2026-12-16",
+  "fetched": "2026-12-17",
   "series": [
-   [
-    "2025-11-11",
-    6820.33
-   ],
    [
     "2025-11-12",
     6820.39
@@ -17425,12 +17397,8 @@
   "label": "Bureau of Reclamation, Elephant Butte Reservoir",
   "unit": "ft",
   "full_pool_ft": null,
-  "fetched": "2026-12-16",
+  "fetched": "2026-12-17",
   "series": [
-   [
-    "2025-11-11",
-    4296.08
-   ],
    [
     "2025-11-12",
     4296.29
@@ -19030,12 +18998,8 @@
   "label": "Bureau of Reclamation, Caballo Reservoir",
   "unit": "ft",
   "full_pool_ft": null,
-  "fetched": "2026-12-16",
+  "fetched": "2026-12-17",
   "series": [
-   [
-    "2025-11-11",
-    4134.15
-   ],
    [
     "2025-11-12",
     4134.16
@@ -20631,12 +20595,8 @@
   "label": "Bureau of Reclamation, Lake Sumner",
   "unit": "ft",
   "full_pool_ft": null,
-  "fetched": "2026-12-16",
+  "fetched": "2026-12-17",
   "series": [
-   [
-    "2025-11-11",
-    4249.14
-   ],
    [
     "2025-11-12",
     4249.23
@@ -22212,12 +22172,8 @@
   "label": "Bureau of Reclamation, Brantley Lake",
   "unit": "ft",
   "full_pool_ft": null,
-  "fetched": "2026-12-16",
+  "fetched": "2026-12-17",
   "series": [
-   [
-    "2025-11-11",
-    3244.89
-   ],
    [
     "2025-11-12",
     3244.91

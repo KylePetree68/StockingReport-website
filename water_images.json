@@ -1131,5 +1131,19 @@
     "confidence": "none",
     "score": 0,
     "image": null
+  },
+  "Cochiti Lake": {
+    "confidence": "high",
+    "score": 100,
+    "image": {
+      "url": "/cochiti.jpg",
+      "page_title": "Cochiti Lake, New Mexico",
+      "page_url": "",
+      "attribution": "Photo by Kyle Petree",
+      "license": "Original photo by site author",
+      "width": 1280,
+      "height": 963,
+      "position": "center 47%"
+    }
   }
 }

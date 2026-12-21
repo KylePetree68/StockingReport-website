@@ -1862,46 +1862,84 @@ def generate_waters_index(data):
 
 def generate_sitemap(data):
     """
-    Generates a sitemap.xml file from the data.
+    Generates a sitemap.xml file from the data with meaningful per-URL lastmod
+    dates (latest stocking record date per water, newest report date for home).
     """
     print("\n--- Starting Sitemap Generation ---")
-    
-    urls = [f"{SITE_URL}/", f"{SITE_URL}/about"]
+
+    today = date.today().isoformat()
+    all_dates = [
+        r["date"]
+        for info in data.values()
+        for r in info.get("records", [])
+        if r.get("date")
+    ]
+    latest_overall = max(all_dates) if all_dates else today
+
+    # Use file mtime (UTC date) for hand-written static pages like /about.
+    about_lastmod = today
+    if os.path.exists("about.html"):
+        about_lastmod = datetime.utcfromtimestamp(os.path.getmtime("about.html")).strftime("%Y-%m-%d")
+
+    entries = [
+        (f"{SITE_URL}/", latest_overall),
+        (f"{SITE_URL}/about", about_lastmod),
+    ]
 
     names = list(data.keys())
+    extra_names = set()
     # Pages for unstocked extra waters (extra_waters.json) belong in the sitemap too.
     if os.path.exists(EXTRA_WATERS_FILE):
         try:
             with open(EXTRA_WATERS_FILE, 'r', encoding='utf-8') as f:
-                names += [k for k in json.load(f) if not k.startswith('_') and k not in data]
+                for k in json.load(f):
+                    if not k.startswith('_') and k not in data:
+                        names.append(k)
+                        extra_names.add(k)
         except Exception as e:
             print(f"Warning: Could not load {EXTRA_WATERS_FILE} for sitemap: {e}")
+
+    extra_lastmod = today
+    if os.path.exists(EXTRA_WATERS_FILE):
+        extra_lastmod = datetime.utcfromtimestamp(os.path.getmtime(EXTRA_WATERS_FILE)).strftime("%Y-%m-%d")
 
     for water_name in names:
         slug = re.sub(r'[^a-z0-9]+', '-', water_name.lower()).strip('-')
         url = f"{SITE_URL}/public/waters/{slug}"
-        urls.append(url)
+        if water_name in extra_names:
+            lastmod = extra_lastmod
+            if os.path.exists(LAKE_LEVELS_FILE):
+                try:
+                    with open(LAKE_LEVELS_FILE, 'r', encoding='utf-8') as f:
+                        ll = json.load(f).get(water_name, {})
+                    if isinstance(ll, dict) and ll.get("series"):
+                        lastmod = ll["series"][-1][0]
+                except Exception:
+                    pass
+        else:
+            recs = data.get(water_name, {}).get("records", [])
+            w_dates = [r["date"] for r in recs if r.get("date")]
+            lastmod = max(w_dates) if w_dates else latest_overall
+        entries.append((url, lastmod))
 
     xml_content = '<?xml version="1.0" encoding="UTF-8"?>\n'
     xml_content += '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-    
-    today = date.today().isoformat()
-    
-    for url in urls:
+
+    for url, lastmod in entries:
         xml_content += '  <url>\n'
         xml_content += f'    <loc>{url}</loc>\n'
-        xml_content += f'    <lastmod>{today}</lastmod>\n'
+        xml_content += f'    <lastmod>{lastmod}</lastmod>\n'
         xml_content += '  </url>\n'
-        
+
     xml_content += '</urlset>'
-    
+
     try:
-        with open(SITEMAP_FILE, "w") as f:
+        with open(SITEMAP_FILE, "w", encoding="utf-8") as f:
             f.write(xml_content)
-        print(f"Successfully generated sitemap with {len(urls)} URLs: {SITEMAP_FILE}")
+        print(f"Successfully generated sitemap with {len(entries)} URLs: {SITEMAP_FILE}")
     except IOError as e:
         print(f"Error writing sitemap file: {e}")
-        
+
     print("--- Sitemap Generation Finished ---")
 
 def run_scraper(rebuild=False):

@@ -166,25 +166,32 @@
 
         async function loadWaters() {
             try {
-                const response = await fetch('/stocking_data.json');
-                if (!response.ok) {
-                    throw new Error(`Failed to load data (${response.status})`);
-                }
-                const stockingData = JSON.parse(await response.text());
-
-                // Waters that have a page but no NMDGF stocking records (extra_waters.json)
-                try {
-                    const extraResp = await fetch('/extra_waters.json');
-                    if (extraResp.ok) {
-                        const extras = JSON.parse(await extraResp.text());
-                        for (const [name, info] of Object.entries(extras)) {
-                            if (name.startsWith('_') || stockingData[name]) continue;
-                            stockingData[name] = { records: [], coords: info.coords || null, unstocked: true };
-                        }
+                let waterNames;
+                const response = await fetch('/waters_index.json');
+                if (response.ok) {
+                    waterNames = JSON.parse(await response.text());
+                } else {
+                    const fallback = await fetch('/stocking_data.json');
+                    if (!fallback.ok) {
+                        throw new Error(`Failed to load data (${fallback.status})`);
                     }
-                } catch (e) { console.warn('extra_waters.json not loaded', e); }
+                    const stockingData = JSON.parse(await fallback.text());
 
-                const waterNames = Object.keys(stockingData).sort();
+                    // Waters that have a page but no NMDGF stocking records (extra_waters.json)
+                    try {
+                        const extraResp = await fetch('/extra_waters.json');
+                        if (extraResp.ok) {
+                            const extras = JSON.parse(await extraResp.text());
+                            for (const [name, info] of Object.entries(extras)) {
+                                if (name.startsWith('_') || stockingData[name]) continue;
+                                stockingData[name] = { records: [], coords: info.coords || null, unstocked: true };
+                            }
+                        }
+                    } catch (e) { console.warn('extra_waters.json not loaded', e); }
+
+                    waterNames = Object.keys(stockingData).sort();
+                }
+
                 waterCount.textContent = waterNames.length;
 
                 watersList.innerHTML = '';

@@ -25,6 +25,7 @@ from scraper import (
     is_valid_length,
     enrich_data_with_coordinates,
     generate_static_pages,
+    generate_waters_index,
     generate_sitemap,
     ARCHIVE_PAGE_URL,
     OUTPUT_FILE,
@@ -136,6 +137,7 @@ def weekly_update():
         # auxiliary JSONs changed (e.g. cleanup_data / apply_coords ran first).
         print("\nRegenerating static pages and sitemap...")
         generate_static_pages(final_data)
+        generate_waters_index(final_data)
         generate_sitemap(final_data)
         print("\n" + "=" * 80)
         print("UPDATE COMPLETE - No changes")
@@ -266,6 +268,7 @@ def weekly_update():
             # Generate static pages and sitemap from cleaned data
             print("\nGenerating static pages and sitemap...")
             generate_static_pages(final_data)
+            generate_waters_index(final_data)
             generate_sitemap(final_data)
 
             print("\n" + "=" * 80)

@@ -355,7 +355,6 @@
         document.getElementById('copyright-year').textContent = new Date().getFullYear();
 
         // Search functionality
-        let stockingData = {};
         let fuse;  // Fuse.js instance for fuzzy search
         const searchInput = document.getElementById('water-search-input');
         const optionsContainer = document.getElementById('custom-select-options');
@@ -390,11 +389,27 @@
 
         async function initializeSearch() {
             try {
-                const response = await fetch('/stocking_data.json');
-                if (!response.ok) return;
-                stockingData = JSON.parse(await response.text());
+                // Lightweight index includes both stocked waters and extra_waters.json (e.g. Cochiti Lake).
+                let waterNames;
+                const response = await fetch('/waters_index.json');
+                if (response.ok) {
+                    waterNames = JSON.parse(await response.text());
+                } else {
+                    const fallback = await fetch('/stocking_data.json');
+                    if (!fallback.ok) return;
+                    const data = JSON.parse(await fallback.text());
+                    try {
+                        const extraResp = await fetch('/extra_waters.json');
+                        if (extraResp.ok) {
+                            const extras = JSON.parse(await extraResp.text());
+                            Object.keys(extras).forEach(k => {
+                                if (!k.startsWith('_') && !data[k]) data[k] = true;
+                            });
+                        }
+                    } catch (e) { /* ignore */ }
+                    waterNames = Object.keys(data).sort();
+                }
 
-                const waterNames = Object.keys(stockingData).sort();
                 optionsContainer.innerHTML = '';
                 waterNames.forEach(name => {
                     const optionDiv = document.createElement('div');
@@ -500,9 +515,8 @@
             }
         });
 
-        // The water list (stocking_data.json, several MB) is only needed for
-        // search, so fetch it when the visitor first reaches for the search box
-        // instead of on every page load.
+        // Load the tiny water-name index (waters_index.json, a few KB) when the
+        // visitor first reaches for the search box instead of on every page load.
         let searchLoading = null;
         function loadSearch() {
             if (!searchLoading) {

@@ -26,6 +26,7 @@ TEMPLATE_FILE = "template.html"
 MOBILE_ROW_LIMIT = 10  # stocking-table rows shown on phones before "Show all"
 OUTPUT_DIR = "public/waters"
 SITEMAP_FILE = "public/sitemap.xml"
+WATERS_INDEX_FILE = "waters_index.json"
 MANUAL_COORDS_FILE = "manual_coordinates.json"
 WATER_IMAGES_FILE  = "water_images.json"
 
@@ -1837,6 +1838,27 @@ def generate_static_pages(data):
     print(f"Generated {generated_count} static pages in '{OUTPUT_DIR}'.")
     print(f"URL validation: {validated_count} NMDGF URLs valid, {fallback_count} fell back to local copies")
     print("--- Static Page Generation Finished ---")
+
+
+def generate_waters_index(data):
+    """
+    Write a tiny sorted list of water names (including extra_waters.json) to
+    waters_index.json so water pages and waters.html don't have to download
+    the multi-MB stocking_data.json just to populate search and the browse list.
+    """
+    names = set(data.keys())
+    if os.path.exists(EXTRA_WATERS_FILE):
+        try:
+            with open(EXTRA_WATERS_FILE, "r", encoding="utf-8") as f:
+                names.update(k for k in json.load(f) if not k.startswith("_"))
+        except Exception as e:
+            print(f"Warning: Could not load {EXTRA_WATERS_FILE} for {WATERS_INDEX_FILE}: {e}")
+    sorted_names = sorted(names)
+    with open(WATERS_INDEX_FILE, "w", encoding="utf-8") as f:
+        json.dump(sorted_names, f, ensure_ascii=False)
+    print(f"Generated {WATERS_INDEX_FILE} with {len(sorted_names)} waters.")
+    return sorted_names
+
 
 def generate_sitemap(data):
     """

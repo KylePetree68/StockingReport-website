@@ -45,10 +45,6 @@ jobs:
         run: |
           python fetch_park_alerts.py
 
-      - name: Fetch new stocking data
-        run: |
-          python weekly_update.py
-
       - name: Clean and merge duplicate water bodies
         run: |
           python cleanup_data.py
@@ -56,6 +52,12 @@ jobs:
       - name: Apply verified GNIS coordinates
         run: |
           cd geocoding && python apply_coords.py
+          cd ..
+          python -c "import json; d=json.load(open('stocking_data.json', encoding='utf-8')); json.dump(d, open('stocking_data_clean.json', 'w', encoding='utf-8'), indent=4, ensure_ascii=False)"
+
+      - name: Fetch new stocking data and rebuild pages
+        run: |
+          python weekly_update.py
 
       # Pages link /tailwind.css instead of the in-browser Play CDN, so rebuild
       # it after page generation in case the generator added new classes.
@@ -73,7 +75,7 @@ jobs:
           git stash
           git rebase origin/main
           git stash pop
-          git add stocking_data_clean.json stocking_data.json lake_levels.json park_alerts.json tailwind.css public/ ':(glob)*-640.webp' ':(glob)*-1280.webp'
+          git add stocking_data_clean.json stocking_data.json lake_levels.json park_alerts.json regulations_raw.json regulations_data.json matched_regulations.json tailwind.css public/ ':(glob)*-640.webp' ':(glob)*-1280.webp'
           git diff --staged --quiet || git commit -m "Daily stocking data update - $(date +'%Y-%m-%d')"
           git push origin main
 

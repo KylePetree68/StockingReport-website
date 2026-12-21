@@ -16,6 +16,7 @@ import shutil
 import os
 import requests
 from datetime import datetime
+from cleanup_data import cleanup_data
 from scraper import (
     get_pdf_links_from_first_page,
     extract_text_from_pdf,
@@ -131,7 +132,8 @@ def weekly_update():
 
     if not new_pdf_links:
         print("\nNo new reports to process. Data is already up-to-date!")
-        # Still regenerate pages/sitemap in case template changed
+        # Still regenerate pages/sitemap in case template, coordinates, or
+        # auxiliary JSONs changed (e.g. cleanup_data / apply_coords ran first).
         print("\nRegenerating static pages and sitemap...")
         generate_static_pages(final_data)
         generate_sitemap(final_data)
@@ -218,34 +220,39 @@ def weekly_update():
         # Backup and save
         print(f"\nSaving updated data...")
         try:
-            # Backup old clean file
+            # Save raw stocking data (indent=2 matches apply_coords.py).
+            if os.path.exists(OUTPUT_FILE):
+                shutil.copy(OUTPUT_FILE, BACKUP_FILE)
+            with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
+                json.dump(final_data, f, indent=2, ensure_ascii=False)
+            print(f"Saved: {OUTPUT_FILE}")
+
+            # Clean and merge duplicates / exclude non-public hatcheries BEFORE
+            # matching regulations or generating HTML pages, so bad entries like
+            # Red River Hatchery Pond never get a page written into public/waters/.
+            print("\nCleaning stocking data...")
             if os.path.exists(CLEAN_DATA_FILE):
                 backup = CLEAN_DATA_FILE.replace('.json', '_backup.json')
                 shutil.copy(CLEAN_DATA_FILE, backup)
                 print(f"Created backup: {backup}")
+            final_data = cleanup_data()
 
-            # Save clean data
-            with open(CLEAN_DATA_FILE, "w") as f:
-                json.dump(final_data, f, indent=4)
-            print(f"Saved: {CLEAN_DATA_FILE}")
-
-            # Also update the regular output file for compatibility
-            if os.path.exists(OUTPUT_FILE):
-                shutil.copy(OUTPUT_FILE, BACKUP_FILE)
-            with open(OUTPUT_FILE, "w") as f:
-                json.dump(final_data, f, indent=4)
-            print(f"Saved: {OUTPUT_FILE}")
+            # Sync cleaned water set back to stocking_data.json so frontend pages,
+            # check_species_matches.py, and match_regulations.py stay in agreement.
+            with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
+                json.dump(final_data, f, indent=2, ensure_ascii=False)
+            print(f"Synced cleaned data to: {OUTPUT_FILE}")
 
             # Fetch and match fishing regulations
             print("\nFetching fishing regulations from NM Game & Fish ArcGIS...")
             try:
-                import subprocess
+                import subprocess, sys
                 # Fetch regulations from ArcGIS
-                result = subprocess.run(["python", "fetch_regulations.py"], capture_output=True, text=True)
+                result = subprocess.run([sys.executable, "fetch_regulations.py"], capture_output=True, text=True)
                 if result.returncode == 0:
                     print("Regulations fetched successfully")
                     # Match with stocking data
-                    result = subprocess.run(["python", "match_regulations.py"], capture_output=True, text=True)
+                    result = subprocess.run([sys.executable, "match_regulations.py"], capture_output=True, text=True)
                     if result.returncode == 0:
                         print("Regulations matched successfully")
                     else:
@@ -256,7 +263,7 @@ def weekly_update():
                 print(f"Warning: Could not update regulations: {e}")
                 print("Continuing with existing regulation data...")
 
-            # Generate static pages and sitemap
+            # Generate static pages and sitemap from cleaned data
             print("\nGenerating static pages and sitemap...")
             generate_static_pages(final_data)
             generate_sitemap(final_data)

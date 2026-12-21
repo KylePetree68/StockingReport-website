@@ -177,6 +177,7 @@
                     <div class="text-xs md:text-sm uppercase tracking-widest drop-shadow">Updates</div>
                 </div>
             </div>
+            <div id="hero-credit" style="position:absolute;bottom:6px;right:10px;font-size:0.65rem;line-height:1.2;color:rgba(255,255,255,0.75);text-shadow:0 1px 2px rgba(0,0,0,0.6);"></div>
         </div>
 
         <!-- Navigation -->
@@ -581,12 +582,12 @@
         copyrightYearSpan.textContent = new Date().getFullYear();
         window.addEventListener('DOMContentLoaded', initializeApp);
 
-        // Hero image crossfade rotation — { url, pos } for per-image crop control
+        // Hero image crossfade rotation — all self-hosted WebP in repo root
         const heroImages = [
-            { url: '/hero.webp',                                                                                                                                                          pos: 'center 60%' },
-            { url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Eagle_Nest_Lake%2C_NM_Picture_1969.jpg/1280px-Eagle_Nest_Lake%2C_NM_Picture_1969.jpg',                    pos: 'center 30%' },
-            { url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Elephant_Butte_Reservoir_Panorama.jpg/1280px-Elephant_Butte_Reservoir_Panorama.jpg',                      pos: 'center 40%' },
-            { url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Williams_Lake_in_New_Mexico%2C_as_of_2024.jpg/1280px-Williams_Lake_in_New_Mexico%2C_as_of_2024.jpg',      pos: 'center 55%' },
+            { url: '/hero.webp',                 pos: 'center 60%', credit: '' },
+            { url: '/hero-eagle-nest.webp',      pos: 'center 30%', credit: 'Eagle Nest Lake — Billy Hathorn, CC BY-SA 3.0', source: 'https://commons.wikimedia.org/wiki/File:Eagle_Nest_Lake,_NM_Picture_1969.jpg' },
+            { url: '/hero-elephant-butte.webp',  pos: 'center 40%', credit: 'Elephant Butte Reservoir — Richard Stephen Haynes, CC BY-SA 4.0', source: 'https://commons.wikimedia.org/wiki/File:Elephant_Butte_Reservoir_Panorama.jpg' },
+            { url: '/hero-williams-lake.webp',   pos: 'center 55%', credit: 'Williams Lake — Highlightwiki, CC BY 4.0', source: 'https://commons.wikimedia.org/wiki/File:Williams_Lake_in_New_Mexico,_as_of_2024.jpg' },
         ];
         // Preload the other slides only after the page has loaded, so they don't
         // compete with the first paint (rotation starts well after that).
@@ -594,9 +595,17 @@
             heroImages.forEach(({ url }) => { const img = new Image(); img.src = url; });
         });
 
-        function applyHeroSlide(el, { url, pos }) {
+        const heroCreditEl = document.getElementById('hero-credit');
+        function applyHeroSlide(el, { url, pos, credit, source }) {
             el.style.backgroundImage = `url('${url}')`;
             el.style.backgroundPosition = pos;
+            if (heroCreditEl) {
+                if (credit && source) {
+                    heroCreditEl.innerHTML = `<a href="${source}" target="_blank" rel="noopener noreferrer nofollow" style="color:inherit;text-decoration:underline;">${credit}</a>`;
+                } else {
+                    heroCreditEl.textContent = credit || '';
+                }
+            }
         }
 
         let heroIdx = Math.floor(Math.random() * heroImages.length);

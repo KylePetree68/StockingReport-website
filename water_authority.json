@@ -877,15 +877,6 @@
     "confidence": "high",
     "source": "NMDGF Fishing Waters Map (ramp ownership)"
   },
-  "Lake Roberts Glenwood Trout Hatchery": {
-    "authority": "Unknown",
-    "category": "unknown",
-    "unit": "",
-    "url": "",
-    "notes": "Data artifact: a hatchery name leaked into the water-name column. Not a real water.",
-    "confidence": "low",
-    "source": "Parser bug"
-  },
   "Lake Sumner": {
     "authority": "NM State Parks",
     "category": "state_park",

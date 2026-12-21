@@ -263,7 +263,13 @@ def final_parser(text, report_url):
         'LS': 'Lisboa Springs Trout Hatchery', 'RL': 'Rock Lake Trout Rearing Facility',
         'FED': 'Federal Hatchery', 'SS': 'Seven Springs Trout Hatchery', 'GW': 'Glenwood Springs Hatchery'
     }
-    hatchery_names_sorted = sorted(hatchery_map.values(), key=len, reverse=True)
+    # Additional spellings NMDGF prints inside PDF rows (e.g. GW printed as
+    # "GLENWOOD TROUT HATCHERY" in 2026-06-26). Kept separate from hatchery_map
+    # so existing display values stay consistent.
+    extra_hatchery_names = [
+        'Glenwood Trout Hatchery',
+    ]
+    hatchery_names_sorted = sorted(list(hatchery_map.values()) + extra_hatchery_names, key=len, reverse=True)
 
     species_regex = re.compile(r"^[A-Z][a-zA-Z]+(?:\s[A-Za-z\s]+)*$")
 

@@ -394,6 +394,11 @@
     "lon": -105.635,
     "source": "gnis-county: Trampas Lakes, Rio Arriba Co."
   },
+  "Manzano Lake": {
+    "lat": 34.6456544,
+    "lon": -106.3455795,
+    "source": "google-maps: Manzano Lake, Torrance Co."
+  },
   "Maxwell Lake 13": {
     "lat": 36.581,
     "lon": -104.589,

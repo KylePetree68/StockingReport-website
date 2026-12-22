@@ -13618,7 +13618,10 @@
                 "reportUrl": "https://wildlife.dgf.nm.gov/download/stocking-report-01_03_20/?wpdmdl=44464&refresh=69cb145ebf10b1774916702"
             }
         ],
-        "coords": null
+        "coords": {
+            "lat": 34.6456544,
+            "lon": -106.3455795
+        }
     },
     "Perch Lake (Guadalupe County)": {
         "records": [

@@ -1242,8 +1242,15 @@ def generate_water_notes_html(water_name, water_notes):
     parts.append('Local Notes</h3>')
     parts.append('<p class="text-sm text-green-800 mb-4">First-hand observations from the site author, not official NMDGF information. Conditions and rules change; verify before you go.</p>')
     if description:
+        def _link_emails(text):
+            escaped = _html.escape(text)
+            return re.sub(
+                r'([A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,})',
+                r'<a href="mailto:\1" class="text-blue-700 hover:underline font-medium">\1</a>',
+                escaped,
+            )
         for para in re.split(r'\n\s*\n', description):
-            parts.append(f'<p class="text-gray-800 mb-3">{_html.escape(para.strip())}</p>')
+            parts.append(f'<p class="text-gray-800 mb-3">{_link_emails(para.strip())}</p>')
     if rows:
         parts.append('<dl class="grid grid-cols-1 sm:grid-cols-[max-content_1fr] gap-x-6 gap-y-2 mt-2">')
         for label, value in rows:

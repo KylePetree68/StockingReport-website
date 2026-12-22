@@ -96676,7 +96676,10 @@
         "reportUrl": "https://wildlife.dgf.nm.gov/download/stocking-report-09_24_21/?wpdmdl=44531&refresh=69cb144f13eb51774916687"
       }
     ],
-    "coords": null
+    "coords": {
+      "lat": 36.742977,
+      "lon": -106.43625
+    }
   },
   "Bonito Lake": {
     "records": [

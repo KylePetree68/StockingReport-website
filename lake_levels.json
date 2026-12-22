@@ -1,5 +1,5 @@
 {
- "_generated": "2026-12-21T07:30:56Z",
+ "_generated": "2026-12-22T07:41:17Z",
  "_readme": "Daily water-surface elevation (ft) or storage (ac-ft) per reservoir; see lake_level_sources.json. Written by fetch_lake_levels.py.",
  "Bluewater Lake": {
   "source": "usgs",
@@ -1559,12 +1559,8 @@
   "label": "USGS 07205500 Eagle Nest Lake near Eagle Nest",
   "unit": "ft",
   "full_pool_ft": null,
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-22",
   "series": [
-   [
-    "2025-11-16",
-    8167.36
-   ],
    [
     "2025-11-17",
     8167.36
@@ -3126,6 +3122,10 @@
     8160.02
    ],
    [
+    "2026-12-12",
+    8160.01
+   ],
+   [
     "2026-12-14",
     8160.05
    ],
@@ -3148,6 +3148,10 @@
    [
     "2026-12-19",
     8160.04
+   ],
+   [
+    "2026-12-20",
+    8160.06
    ]
   ]
  },
@@ -4557,12 +4561,8 @@
   "label": "USGS 07226800 Ute Reservoir near Logan (storage)",
   "unit": "ac-ft",
   "full_pool_ft": null,
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-22",
   "series": [
-   [
-    "2025-11-16",
-    197700.0
-   ],
    [
     "2025-11-17",
     197300.0
@@ -6154,6 +6154,10 @@
    [
     "2026-12-19",
     185500.0
+   ],
+   [
+    "2026-12-20",
+    185600.0
    ]
   ]
  },
@@ -12582,12 +12586,8 @@
   "label": "Bureau of Reclamation, Heron Reservoir",
   "unit": "ft",
   "full_pool_ft": null,
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-22",
   "series": [
-   [
-    "2025-11-16",
-    7082.15
-   ],
    [
     "2025-11-17",
     7082.07
@@ -14179,6 +14179,10 @@
    [
     "2026-12-19",
     7107.28
+   ],
+   [
+    "2026-12-20",
+    7107.16
    ]
   ]
  },
@@ -14187,12 +14191,8 @@
   "label": "Bureau of Reclamation, Navajo Reservoir",
   "unit": "ft",
   "full_pool_ft": null,
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-22",
   "series": [
-   [
-    "2025-11-16",
-    6033.01
-   ],
    [
     "2025-11-17",
     6032.98
@@ -15784,6 +15784,10 @@
    [
     "2026-12-19",
     6076.15
+   ],
+   [
+    "2026-12-20",
+    6076.22
    ]
   ]
  },
@@ -15792,12 +15796,8 @@
   "label": "Bureau of Reclamation, El Vado Lake",
   "unit": "ft",
   "full_pool_ft": null,
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-22",
   "series": [
-   [
-    "2025-11-16",
-    6820.24
-   ],
    [
     "2025-11-17",
     6820.19
@@ -17389,6 +17389,10 @@
    [
     "2026-12-19",
     6815.82
+   ],
+   [
+    "2026-12-20",
+    6816.0
    ]
   ]
  },
@@ -17397,16 +17401,8 @@
   "label": "Bureau of Reclamation, Elephant Butte Reservoir",
   "unit": "ft",
   "full_pool_ft": null,
-  "fetched": "2026-12-20",
+  "fetched": "2026-12-22",
   "series": [
-   [
-    "2025-11-15",
-    4297.02
-   ],
-   [
-    "2025-11-16",
-    4297.22
-   ],
    [
     "2025-11-17",
     4297.44
@@ -18990,6 +18986,14 @@
    [
     "2026-12-18",
     4334.99
+   ],
+   [
+    "2026-12-19",
+    4335.34
+   ],
+   [
+    "2026-12-20",
+    4335.78
    ]
   ]
  },
@@ -18998,12 +19002,8 @@
   "label": "Bureau of Reclamation, Caballo Reservoir",
   "unit": "ft",
   "full_pool_ft": null,
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-22",
   "series": [
-   [
-    "2025-11-16",
-    4134.16
-   ],
    [
     "2025-11-17",
     4134.17
@@ -20587,6 +20587,10 @@
    [
     "2026-12-19",
     4139.46
+   ],
+   [
+    "2026-12-20",
+    4139.47
    ]
   ]
  },

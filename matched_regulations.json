@@ -1475,12 +1475,12 @@
     }
   },
   "metadata": {
-    "total_stocking_waters": 171,
+    "total_stocking_waters": 169,
     "total_regulation_waters": 105,
     "matched_count": 83,
-    "match_rate": "48.5%",
+    "match_rate": "49.1%",
     "regulation_metadata": {
-      "last_updated": "2026-09-19T20:57:34",
+      "last_updated": "2026-12-25T07:51:19",
       "source": "NM Game & Fish ArcGIS Feature Service",
       "source_url": "https://services2.arcgis.com/CjbW1bVhK4dB3WOa/arcgis/rest/services/Fishing_Waters_Map_WFL1/FeatureServer",
       "total_records": 161,

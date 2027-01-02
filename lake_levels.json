@@ -1,17 +1,13 @@
 {
- "_generated": "2027-01-01T08:38:40Z",
+ "_generated": "2027-01-02T07:58:08Z",
  "_readme": "Daily water-surface elevation (ft) or storage (ac-ft) per reservoir; see lake_level_sources.json. Written by fetch_lake_levels.py.",
  "Bluewater Lake": {
   "source": "usgs",
   "label": "USGS 08341400 Bluewater Lake near Bluewater",
   "unit": "ft",
   "full_pool_ft": null,
-  "fetched": "2027-01-01",
+  "fetched": "2027-01-02",
   "series": [
-   [
-    "2025-11-27",
-    7369.08
-   ],
    [
     "2025-11-28",
     7369.07
@@ -1555,6 +1551,10 @@
    [
     "2026-12-31",
     7366.36
+   ],
+   [
+    "2027-01-01",
+    7366.36
    ]
   ]
  },
@@ -1563,12 +1563,8 @@
   "label": "USGS 07205500 Eagle Nest Lake near Eagle Nest",
   "unit": "ft",
   "full_pool_ft": null,
-  "fetched": "2027-01-01",
+  "fetched": "2027-01-02",
   "series": [
-   [
-    "2025-11-27",
-    8167.39
-   ],
    [
     "2025-11-28",
     8167.42
@@ -3160,6 +3156,10 @@
    [
     "2026-12-31",
     8160.11
+   ],
+   [
+    "2027-01-01",
+    8160.13
    ]
   ]
  },
@@ -3168,12 +3168,8 @@
   "label": "USGS 07199450 Lake Maloya near Raton",
   "unit": "ft",
   "full_pool_ft": null,
-  "fetched": "2027-01-01",
+  "fetched": "2027-01-02",
   "series": [
-   [
-    "2025-11-27",
-    7510.87
-   ],
    [
     "2025-11-28",
     7510.87
@@ -4573,12 +4569,8 @@
   "label": "USGS 07226800 Ute Reservoir near Logan (storage)",
   "unit": "ac-ft",
   "full_pool_ft": null,
-  "fetched": "2027-01-01",
+  "fetched": "2027-01-02",
   "series": [
-   [
-    "2025-11-27",
-    197800.0
-   ],
    [
     "2025-11-28",
     197700.0
@@ -12602,12 +12594,8 @@
   "label": "Bureau of Reclamation, Heron Reservoir",
   "unit": "ft",
   "full_pool_ft": null,
-  "fetched": "2027-01-01",
+  "fetched": "2027-01-02",
   "series": [
-   [
-    "2025-11-27",
-    7081.95
-   ],
    [
     "2025-11-28",
     7081.95
@@ -14199,6 +14187,10 @@
    [
     "2026-12-30",
     7106.98
+   ],
+   [
+    "2026-12-31",
+    7106.97
    ]
   ]
  },
@@ -14207,12 +14199,8 @@
   "label": "Bureau of Reclamation, Navajo Reservoir",
   "unit": "ft",
   "full_pool_ft": null,
-  "fetched": "2027-01-01",
+  "fetched": "2027-01-02",
   "series": [
-   [
-    "2025-11-27",
-    6033.1
-   ],
    [
     "2025-11-28",
     6033.11
@@ -15804,6 +15792,10 @@
    [
     "2026-12-30",
     6076.6
+   ],
+   [
+    "2026-12-31",
+    6076.64
    ]
   ]
  },
@@ -15812,12 +15804,8 @@
   "label": "Bureau of Reclamation, El Vado Lake",
   "unit": "ft",
   "full_pool_ft": null,
-  "fetched": "2027-01-01",
+  "fetched": "2027-01-02",
   "series": [
-   [
-    "2025-11-27",
-    6819.67
-   ],
    [
     "2025-11-28",
     6819.59
@@ -17409,6 +17397,10 @@
    [
     "2026-12-30",
     6816.81
+   ],
+   [
+    "2026-12-31",
+    6816.88
    ]
   ]
  },
@@ -17417,12 +17409,8 @@
   "label": "Bureau of Reclamation, Elephant Butte Reservoir",
   "unit": "ft",
   "full_pool_ft": null,
-  "fetched": "2027-01-01",
+  "fetched": "2027-01-02",
   "series": [
-   [
-    "2025-11-27",
-    4299.92
-   ],
    [
     "2025-11-28",
     4300.19
@@ -19010,6 +18998,10 @@
    [
     "2026-12-30",
     4338.99
+   ],
+   [
+    "2026-12-31",
+    4339.32
    ]
   ]
  },
@@ -19018,12 +19010,8 @@
   "label": "Bureau of Reclamation, Caballo Reservoir",
   "unit": "ft",
   "full_pool_ft": null,
-  "fetched": "2027-01-01",
+  "fetched": "2027-01-02",
   "series": [
-   [
-    "2025-11-27",
-    4134.3
-   ],
    [
     "2025-11-28",
     4134.29
@@ -20607,6 +20595,10 @@
    [
     "2026-12-30",
     4139.54
+   ],
+   [
+    "2026-12-31",
+    4139.55
    ]
   ]
  },
@@ -20615,12 +20607,8 @@
   "label": "Bureau of Reclamation, Lake Sumner",
   "unit": "ft",
   "full_pool_ft": null,
-  "fetched": "2027-01-01",
+  "fetched": "2027-01-02",
   "series": [
-   [
-    "2025-11-27",
-    4250.5
-   ],
    [
     "2025-11-28",
     4250.52
@@ -22184,6 +22172,10 @@
    [
     "2026-12-30",
     4254.78
+   ],
+   [
+    "2026-12-31",
+    4254.84
    ]
   ]
  },
@@ -22192,12 +22184,8 @@
   "label": "Bureau of Reclamation, Brantley Lake",
   "unit": "ft",
   "full_pool_ft": null,
-  "fetched": "2027-01-01",
+  "fetched": "2027-01-02",
   "series": [
-   [
-    "2025-11-27",
-    3245.51
-   ],
    [
     "2025-11-28",
     3245.56
@@ -23777,6 +23765,10 @@
    [
     "2026-12-30",
     3255.04
+   ],
+   [
+    "2026-12-31",
+    3255.11
    ]
   ]
  }
